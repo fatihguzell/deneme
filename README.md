@@ -1,0 +1,2 @@
+# deneme
+Kudüs Kaşifleri Deneme
